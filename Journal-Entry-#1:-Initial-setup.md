@@ -25,3 +25,8 @@ Actual time: ~ 1 hr <br/>
 * Docker installed and container for course image run with no issues
 
 ## Conclusion
+* Ready to start off the course with the repo and wiki all set up.
+* Docker will be a great/useful tool for most projects, so excited to learn more of it during the course.
+
+## References
+Steipe, B., & Isserlin, R. (Edited). (2021). Chapter 2 Installing R and RStudio. https://bcb420-2022.github.io/R_basics/r-install.html#r_docker.
