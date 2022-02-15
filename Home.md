@@ -5,3 +5,4 @@
 
 ## Journal Entries
 * Journal #1: [Initial Setup](https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%231:-Initial-setup)
+* Journal #2: [Assignment 1](https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%232:-Assignment-1)
