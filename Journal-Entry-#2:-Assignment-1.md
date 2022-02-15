@@ -13,7 +13,7 @@
 * Filtering data
   * Filtered out low counts from the data set. The threshold was set to 3 as the edgeR recommends the threshold to be the number of replications in our dataset.
 * Mapping the Data.
-  * Mapping was successful using biomarT R package, but there were 1012 missing identifiers.
+  * Mapping was successful using biomarT R package with grch38.p13 , but there were 1012 missing identifiers.
   * I decided to map them to gene names instead of symbols.
     * I really don't know what to do with these missing symbols, but I do have a record of which ones are missing, so I could possibly chuck these out later on / try other solutions. But for now, I thought using gene names was a sufficient solution to the problem.
 * Normalizing the data.
