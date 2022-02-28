@@ -17,7 +17,7 @@ Fusion Gene annotation DataBase (FusionGDB) is a database for functional annotat
 
 **2. When and where was it published? Was it published?**
 
-FusionGDB was initially published in Nucleic Acids research: [FusionGDB Publication](https://academic.oup.com/nar/article/47/D1/D994/5165347?searchresult=1) in November 2018. The most recent [publication](https://academic.oup.com/nar/article/50/D1/D1221/6424754?searchresult=1) was in November 2021.
+FusionGDB was initially published in Nucleic Acids research: [FusionGDB Publication](https://academic.oup.com/nar/article/47/D1/D994/5165347?searchresult=1) in November 2018 (Kim & Zhou, 2018). The most recent [publication](https://academic.oup.com/nar/article/50/D1/D1221/6424754?searchresult=1) was in November 2021 (Kim et al., 2021).
 
 **3. Is this annotation set updated regularly or is it a static source?**
 
