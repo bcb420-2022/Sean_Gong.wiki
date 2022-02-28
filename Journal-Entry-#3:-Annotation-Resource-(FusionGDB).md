@@ -13,7 +13,7 @@ Answers for the set of questions.
 
 **1. What sort of data is it? What sort of information does it offer us?**
 
-Fusion Gene annotation DataBase (FusionGDB) is a database for functional annotation of fusion genes in cancer. There are 48 117 fusion genes in the database with functional annotations such as gene assessment across pan-cancer fusion genes, open reading frame (ORF) assignment, protein domain retention search based on multiple isoform gene structure with multiple break points, and fusion transcript/amino acid sequences for each break point and gene isoforms. (reference)
+Fusion Gene annotation DataBase (FusionGDB) is a database for functional annotation of fusion genes in cancer. There are 48 117 fusion genes in the database with functional annotations such as gene assessment across pan-cancer fusion genes, open reading frame (ORF) assignment, protein domain retention search based on multiple isoform gene structure with multiple break points, and fusion transcript/amino acid sequences for each break point and gene isoforms (Kim & Zhou, 2018).
 
 **2. When and where was it published? Was it published?**
 
@@ -38,3 +38,8 @@ The identifiers associated with the annotations in FusionGDB are Entrez gene IDs
 ## Conclusion
 Successfully completed homework #1 and got to learn about a new data base that might be useful in the future when working with fusion genes!
 
+## References
+
+Kim, P., Tan, H., Liu, J., Lee, H., Jung, H., Kumar, H., & Zhou, X. (2021). FusionGDB 2.0: fusion gene annotation updates aided by deep learning. Nucleic Acids Research, 50(D1), D1221–D1230. https://doi.org/10.1093/nar/gkab1056
+
+Kim, P., & Zhou, X. (2018). FusionGDB: fusion gene annotation DataBase. Nucleic Acids Research, 47(D1), D994–D1004. https://doi.org/10.1093/nar/gky1067
