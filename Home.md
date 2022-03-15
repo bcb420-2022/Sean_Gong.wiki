@@ -8,6 +8,6 @@
 * Journal #2: [Assignment 1](https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%232:-Assignment-1)
 * Journal #3: [Homework 1 - Annotation Sources](https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%232:-Annotation-Resource)
 * Journal #4: [Assignment 2](https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%234:-Assignment-2)
-## Assignemnts
+## Assignments
 * Assignment Notebook #1: [Assignment 1](https://github.com/bcb420-2022/Sean_Gong/blob/main/A1.html)
 * Assignment Notebook #2: [Assignment 2](https://github.com/bcb420-2022/Sean_Gong/blob/main/A2_SeanGong.html)
