@@ -10,4 +10,4 @@
 * Journal #4: [Assignment 2](https://github.com/bcb420-2022/Sean_Gong/wiki/Journal-Entry-%234:-Assignment-2)
 ## Assignemnts
 * Assignment Notebook #1: [Assignment 1](https://github.com/bcb420-2022/Sean_Gong/blob/main/A1.html)
-* Assignment Notebook #2:
+* Assignment Notebook #2: [Assignment 2](https://github.com/bcb420-2022/Sean_Gong/blob/main/A2_SeanGong.html)
